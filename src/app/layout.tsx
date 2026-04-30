@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
-import { ThemeScript } from "../components/shared/ThemeScript";
-import { ServiceWorkerRegistration } from "../components/shared/ServiceWorkerRegistration";
+import { ServiceWorkerRegistration } from "@/components/shared/ServiceWorkerRegistration";
+import { ThemeScript } from "@/components/shared/ThemeScript";
 
 export const metadata: Metadata = {
   title: "Habit Tracker",
