@@ -19,12 +19,12 @@
     "next": "latest",
     "react": "latest",
     "react-dom": "latest",
-    "tailwindcss": "^4.2.4",
     "uuid": "latest"
   },
   "devDependencies": {
     "@biomejs/biome": "latest",
     "@playwright/test": "latest",
+    "@tailwindcss/postcss": "^4.2.4",
     "@testing-library/jest-dom": "latest",
     "@testing-library/react": "latest",
     "@testing-library/user-event": "latest",
@@ -35,6 +35,7 @@
     "@vitejs/plugin-react": "latest",
     "@vitest/coverage-v8": "latest",
     "jsdom": "latest",
+    "tailwindcss": "^4.0.0",
     "typescript": "latest",
     "vitest": "latest"
   }
